@@ -41,7 +41,7 @@
 
   <main id="main">
     <div class="hero">
-      <img class="hero__photo" src="final_picture.JPEG" alt="Portrait of Victor Gaya" />
+      <img class="portrait" src="final_picture.JPEG" alt="Portrait of Victor Gaya" width="132" height="132" />
       <div>
         <h1 class="hero__name">Victor Gaya</h1>
         <p class="hero__tagline">Deep learning for optical &amp; SAR remote sensing</p>
@@ -50,6 +50,10 @@
           <a href="https://scholar.google.com/citations?user=8nIp1XUAAAAJ" target="_blank" rel="noopener">
             <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5.242 13.769 0 9.5 12 0l12 9.5-5.242 4.269C17.548 11.249 14.978 9.5 12 9.5c-2.977 0-5.548 1.748-6.758 4.269zM12 10a7 7 0 1 0 0 14 7 7 0 0 0 0-14z"/></svg>
             Google Scholar
+          </a>
+          <a href="https://www.researchgate.net/profile/Victor-Gaya?ev=hdr_xprf" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19.586 0q-1.226.001-2.073.565q-.846.565-1.213 1.68a3 3 0 0 0-.112.437a8 8 0 0 0-.078.53a9 9 0 0 0-.05.727q-.014.423-.013 1.016a31.121 31.123 0 0 0 .014 1.017a9 9 0 0 0 .05.727a8 8 0 0 0 .077.53h-.005a3 3 0 0 0 .113.438q.368 1.114 1.214 1.68q.847.564 2.075.564c.8 0 1.536-.213 2.105-.603c.57-.39.94-.916 1.175-1.65c.076-.235.135-.558.177-.93a11 11 0 0 0 .043-1.207v-.82q0-.142-.14-.142h-3.064q-.14 0-.14.141v.956q0 .14.14.14h1.666q.084.001.084.086c0 .36 0 .62-.036.865c-.038.244-.1.447-.147.606c-.108.385-.348.664-.638.876s-.738.35-1.227.35c-.545 0-.901-.15-1.21-.353c-.306-.203-.517-.454-.67-.915a3 3 0 0 1-.147-.762a17.366 17.367 0 0 1-.034-.656q-.015-.39-.014-.939a26.401 26.403 0 0 1 .014-.938a16 16 0 0 1 .035-.656a3.2 3.2 0 0 1 .148-.76a1.9 1.9 0 0 1 .742-1.01c.344-.244.593-.352 1.137-.352c.508 0 .815.096 1.144.303c.33.207.528.492.764.925q.069.141.198.07l1.044-.43q.113-.072.042-.199a3.6 3.6 0 0 0-.466-.742a3 3 0 0 0-.679-.607a3.3 3.3 0 0 0-.903-.41A4 4 0 0 0 19.586 0M8.217 5.836c-1.69 0-3.036.086-4.297.086c-1.146 0-2.291 0-3.007-.029v.831l1.088.2c.744.144 1.174.488 1.174 2.264v11.288c0 1.777-.43 2.12-1.174 2.263l-1.088.2v.832c.773-.029 2.12-.086 3.465-.086c1.29 0 2.951.057 3.667.086v-.831l-1.49-.2c-.773-.115-1.174-.487-1.174-2.264v-4.784c.688.057 1.29.057 2.206.057c1.748 3.123 3.41 5.472 4.355 6.56c.86 1.032 2.177 1.691 3.839 1.691c.487 0 1.003-.086 1.318-.23v-.744c-1.031 0-2.063-.716-2.808-1.518c-1.26-1.376-2.95-3.582-4.355-6.074c2.32-.545 4.04-2.722 4.04-4.9c0-3.208-2.492-4.698-5.758-4.698zm-.515 1.29c2.406 0 3.839 1.26 3.839 3.552c0 2.263-1.547 3.782-4.097 3.782c-.974 0-1.404-.03-2.063-.086v-7.19c.66-.059 1.547-.059 2.32-.059z"/></svg>
+            ResearchGate
           </a>
           <a href="https://orcid.org/0009-0004-2700-7760" target="_blank" rel="noopener">
             <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0C5.372 0 0 5.372 0 12s5.372 12 12 12 12-5.372 12-12S18.628 0 12 0zM7.369 4.378c.525 0 .947.431.947.947s-.422.947-.947.947a.95.95 0 0 1-.947-.947c0-.516.422-.947.947-.947zm-.722 3.038h1.444v10.041H6.647V7.416zm3.562 0h3.9c3.712 0 5.344 2.653 5.344 5.025 0 2.578-2.016 5.016-5.325 5.016h-3.919V7.416zm1.444 1.303v7.444h2.297c2.359 0 3.947-1.575 3.947-3.722 0-2.016-1.453-3.722-3.884-3.722h-2.36z"/></svg>
@@ -71,42 +75,43 @@
       </div>
     </div>
 
-    <section class="card">
+    <section>
       <h2>About me</h2>
       <p>
-        I am a PhD graduate from <strong>Télécom Paris (Institut Polytechnique de Paris)</strong>, where I worked with the <strong>CEA</strong> (Commissariat à l'Énergie Atomique et aux Énergies Alternatives) on deep learning methods for SAR (Synthetic Aperture Radar) image restoration. I defended my thesis, <em><a href="https://theses.hal.science/tel-05480014" target="_blank" rel="noopener">Deep learning for SAR image enhancement: multi-modal fusion and interferometric denoising</a></em>, in 2025.
+        I’m a computer vision researcher developing physics-informed methods for Earth observation. I’m interested in how optical imagery can help us interpret data from synthetic aperture radar (SAR).
       </p>
       <p>
-        I am now a <strong>Research Fellow at the National University of Singapore</strong>, working on deep learning for optical and SAR remote sensing. My current topics include vision-language models, InSAR, cross-modal registration, diffusion-based image translation, calibration, polarimetry, and physics-informed models. I also co-supervise several students across these directions.
+        I completed my PhD at Télécom Paris (Institut Polytechnique de Paris) in 2025, working with the CEA. My <a href="https://theses.hal.science/tel-05480014" target="_blank" rel="noopener">thesis</a> explored how to reduce noise in radar images and recover phase measurements used to reconstruct terrain in 3D. Before my PhD, I worked at the French Space Agency (CNES) on detecting anomalies in satellite telemetry.
       </p>
     </section>
 
-    <section class="card card--highlight">
-      <div class="current-position__label">Current position</div>
-      <div class="current-position__title">Research Fellow</div>
-      <div class="current-position__org">National University of Singapore (NUS) &mdash; 2026–present</div>
-      <p class="current-position__desc">
-        Deep learning for optical &amp; SAR remote sensing. Co-supervising students on
-        vision-language models, InSAR, cross-modal registration, diffusion-based image
-        translation and calibration, alongside my own work on polarimetry and
-        physics-informed models.
-      </p>
-      <div class="topic-tags">
-        <span class="topic-tag">Vision-language models</span>
-        <span class="topic-tag">InSAR</span>
-        <span class="topic-tag">Cross-modal registration</span>
-        <span class="topic-tag">Diffusion image translation</span>
-        <span class="topic-tag">Calibration</span>
-        <span class="topic-tag">Polarimetry</span>
-        <span class="topic-tag">Physics-informed models</span>
-      </div>
+    <section class="card position-card" aria-labelledby="current-position">
+      <header class="position-card__header">
+        <h2 id="current-position">Current position</h2>
+        <span><time datetime="2026">2026</time>–present</span>
+      </header>
+      <h3>Research Fellow</h3>
+      <p class="position-card__affiliation">National University of Singapore</p>
+      <p>I work on radar polarimetry and physics-informed models. I also co-supervise projects on vision-language models, radar interferometry, and optical–radar image alignment, translation, and calibration.</p>
     </section>
 
-    <a class="card" href="publications.html" style="display:block">
-      <div class="teaser__label">Latest publication</div>
-      <div class="teaser__title">Self-supervised interferogram restoration by regularized inversion of despeckled projections</div>
-      <div class="teaser__meta">Gaya, Denis, Pinel-Puysségur, Bultingaire &amp; Tupin — <em>IEEE J-STARS</em>, 2026</div>
-    </a>
+    <section aria-labelledby="selected-research">
+      <h2 id="selected-research">Selected research</h2>
+      <article class="research-project">
+        <header class="research-project__header">
+          <h3><a href="https://doi.org/10.1109/JSTARS.2026.3722046">Interferogram restoration</a></h3>
+          <span class="research-project__venue">IEEE J-STARS · 2026</span>
+        </header>
+        <p>Recovering phase and coherence from noisy radar interferograms.</p>
+      </article>
+      <article class="research-project">
+        <header class="research-project__header">
+          <h3><a href="https://doi.org/10.1109/IGARSS53475.2024.10642047">Optical–SAR fusion</a></h3>
+          <span class="research-project__venue">IGARSS · 2024</span>
+        </header>
+        <p>Using optical imagery to reduce speckle in radar images.</p>
+      </article>
+    </section>
 
     <div class="quick-links">
       <a href="publications.html" class="quick-link-card">
