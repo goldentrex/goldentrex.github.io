@@ -464,11 +464,6 @@ p:last-child {
   gap: 14px;
 }
 
-.home-awards-link {
-  margin-top: 12px;
-  font-size: 0.88rem;
-}
-
 .quick-link-card {
   background: var(--surface);
   border: 1px solid var(--border);
@@ -561,8 +556,36 @@ p:last-child {
 }
 
 /* ---- Hackathon awards -------------------------------------- */
+.hackathon-awards {
+  margin-top: clamp(36px, 7vw, 60px);
+}
+
 #hackathon-awards {
   scroll-margin-top: 80px;
+}
+
+.award-entry + .award-entry {
+  margin-top: 16px;
+  padding-top: 16px;
+  border-top: 1px solid var(--border);
+}
+
+.award-entry__header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 2px 12px;
+  margin-bottom: 6px;
+}
+
+.award-entry__header h3 {
+  margin: 0;
+}
+
+.award-entry__result {
+  font-size: 0.88rem;
+  color: var(--text-muted);
 }
 
 .award-description,
