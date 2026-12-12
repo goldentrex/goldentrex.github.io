@@ -464,6 +464,11 @@ p:last-child {
   gap: 14px;
 }
 
+.home-awards-link {
+  margin-top: 12px;
+  font-size: 0.88rem;
+}
+
 .quick-link-card {
   background: var(--surface);
   border: 1px solid var(--border);
@@ -556,6 +561,10 @@ p:last-child {
 }
 
 /* ---- Hackathon awards -------------------------------------- */
+#hackathon-awards {
+  scroll-margin-top: 80px;
+}
+
 .award-description,
 .award-credits {
   margin-bottom: 6px;
